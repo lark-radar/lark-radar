@@ -49,3 +49,4 @@
 | [CaoMeiYouRen/push-all-in-one](https://github.com/CaoMeiYouRen/push-all-in-one) | 通知工具 | 多平台推送通知工具 |
 | [y49/tlive](https://github.com/y49/tlive) | Bot / Live | 直播 / 消息机器人相关项目 |
 | [leemysw/feishu-docx](https://github.com/leemysw/feishu-docx) | 文档工具 | 飞书文档 / docx 相关工具 |
+| [spira-lab/grok-bot-lark-bridge](https://github.com/spira-lab/grok-bot-lark-bridge) | IM Bridge | Lark/Feishu 与 Grok Bot webhook routine 的自托管桥接 |
